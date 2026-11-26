@@ -9,6 +9,7 @@
 </div>
 
 <br>
+<img width="1280" height="720" alt="WhatsApp Image 2026-0at 9 48 42 PM" src="https://github.com/user-attachments/assets/8837b764-07fe-454b-83ab-cdf558c18ca5" />
 
 ## 📌 Project Overview
 **Happy Robot** was developed by team **EngMechaffine** during the **MakerVerse Hackathon Season 2**, hosted by AL_Muka'ab and Creativa Hub Sohag. 
